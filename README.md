@@ -1,0 +1,1 @@
+# esp32-failsafe-thermal-interlock
